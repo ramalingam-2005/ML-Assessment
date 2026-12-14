@@ -1,0 +1,38 @@
+{
+  "n_train": 47309,
+  "n_outliers_dropped": 691,
+  "trend_slope_per_day": 0.0001758168444054569,
+  "trend_intercept": -0.021162068150677612,
+  "trend_pct_per_30_days": 0.528844002417661,
+  "feature_gain_share": {
+    "distance": 0.7952,
+    "log_dist": 0.109,
+    "hav": 0.0843,
+    "equip": 0.0064,
+    "weight": 0.0013,
+    "market_index": 0.0013,
+    "quote_signal": 0.0007,
+    "pickup_lat": 0.0004,
+    "dlon": 0.0004,
+    "delivery_lat": 0.0003,
+    "delivery_lon": 0.0003,
+    "pickup_lon": 0.0003,
+    "dom": 0.0001,
+    "dlat": 0.0,
+    "dow": 0.0,
+    "w_missing": 0.0,
+    "mi_missing": 0.0
+  },
+  "pred_summary": {
+    "count": 12000.0,
+    "mean": 2377.37,
+    "std": 1372.28,
+    "min": 203.75,
+    "25%": 1281.9,
+    "50%": 2051.69,
+    "75%": 3376.26,
+    "max": 6919.45
+  },
+  "december_min": 827.07,
+  "december_max": 850.72
+}

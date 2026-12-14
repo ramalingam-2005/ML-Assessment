@@ -1,0 +1,70 @@
+{
+  "rows": {
+    "train": 48000,
+    "validation": 12000
+  },
+  "date_range": {
+    "train": [
+      "2025-01-01",
+      "2025-10-31"
+    ],
+    "validation": [
+      "2025-11-01",
+      "2025-12-31"
+    ]
+  },
+  "missing": {
+    "train_weight": 300,
+    "train_market_index": 374,
+    "val_weight": 165,
+    "val_market_index": 249
+  },
+  "negative_weight": {
+    "train": 292,
+    "validation": 145
+  },
+  "weight_clipped_at_47500": {
+    "train": 1204
+  },
+  "distance_floor_70": {
+    "train": 48
+  },
+  "cities_only_in_validation": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "market_index_mean": {
+    "train": 1.0833867156595136,
+    "validation": 0.9269130491022041
+  },
+  "duplicates": {
+    "train_ids": 0,
+    "val_ids": 0
+  },
+  "rate_per_mile_quantiles": {
+    "0.005": 0.746,
+    "0.01": 1.674,
+    "0.5": 2.145,
+    "0.99": 3.177,
+    "0.995": 6.314
+  },
+  "rpm_below_1.3": 337,
+  "rpm_above_3.6": 340,
+  "corr_rate_distance": 0.9085191518300794,
+  "median_rpm_by_equipment": {
+    "Dry Van": 2.046,
+    "Flatbed": 2.22,
+    "Reefer": 2.312
+  },
+  "time_drift": {
+    "slope_per_day": 0.00014371155808337035,
+    "pct_per_30_days": 0.43206539686209133,
+    "r2_of_daily_residual_vs_time": 0.736927349080669
+  }
+}
